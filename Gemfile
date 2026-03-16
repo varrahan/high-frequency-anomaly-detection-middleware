@@ -15,5 +15,5 @@ group :development, :test do
   gem "brakeman", "8.0.3", require: false
   gem "bundler-audit", "0.9.3", require: false
   gem "debug", "1.11.1"
-  gem "mocha", "3.0.2", require: false
+  gem "mocha", "3.1.0", require: false
 end
