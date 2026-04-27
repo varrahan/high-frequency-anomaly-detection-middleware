@@ -180,7 +180,7 @@ GEM
     psych (5.3.1)
       date
       stringio
-    puma (7.2.0)
+    puma (8.0.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.5)
@@ -275,7 +275,7 @@ DEPENDENCIES
   importmap-rails (= 2.2.3)
   mocha (= 3.0.2)
   pg (~> 1.1)
-  puma (~> 7.2)
+  puma (~> 8.0)
   rails (~> 8.1)
   redis (~> 5.0)
   turbo-rails (= 2.0.23)
