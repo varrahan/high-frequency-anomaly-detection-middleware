@@ -3,7 +3,7 @@ source "https://rubygems.org"
 ruby "3.4.8"
 
 gem "rails", "~> 8.1"
-gem "bootsnap", "1.23.0"
+gem "bootsnap", "1.24.4"
 gem "pg", "~> 1.1"
 gem "puma", "~> 7.2"
 gem "redis", "~> 5.0"
