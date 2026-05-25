@@ -8,7 +8,7 @@ gem "pg", "~> 1.1"
 gem "puma", "~> 7.2"
 gem "redis", "~> 5.0"
 gem "turbo-rails", "2.0.23"
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 gem "importmap-rails", "2.2.3"
 
 group :development, :test do
